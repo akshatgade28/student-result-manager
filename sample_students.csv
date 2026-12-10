@@ -1,0 +1,10 @@
+# SAMPLE DATA - made-up students and marks, only for trying the program
+roll_no,name,Maths,Physics,Programming,Data Structures,English
+1,Student A,78,65,88,81,72
+2,Student B,92,85,95,90,88
+3,Student C,45,38,60,52,66
+4,Student D,67,71,58,63,80
+5,Student E,55,49,72,41,59
+6,Student F,88,79,91,94,83
+7,Student G,34,42,47,39,51
+8,Student H,73,68,80,77,70
